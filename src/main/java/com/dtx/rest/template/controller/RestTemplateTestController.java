@@ -24,5 +24,9 @@ public class RestTemplateTestController {
 		String msg = template.getForEntity(serviceUrl,String.class).getBody();
 		return new ResponseEntity<String>(msg,HttpStatus.OK);
 	}
+	
+	public String getName() {
+		return "Satya";
+	}
 
 }
