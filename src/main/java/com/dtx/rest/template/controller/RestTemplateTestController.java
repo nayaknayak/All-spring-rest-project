@@ -25,8 +25,5 @@ public class RestTemplateTestController {
 		return new ResponseEntity<String>(msg,HttpStatus.OK);
 	}
 	
-	public String getName() {
-		return "Satya";
-	}
-
+	
 }
